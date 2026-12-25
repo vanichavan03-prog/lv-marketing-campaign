@@ -1,0 +1,77 @@
+{
+  "total_weeks": 24,
+  "season_start": "2027-03-01",
+  "season_end": "2027-08-15",
+  "phases": [
+    {
+      "id": 1,
+      "name": "Whisper & Tease",
+      "week_start": 1,
+      "week_end": 4,
+      "dates": "1 Mar – 28 Mar 2027",
+      "objective": "Seed quiet anticipation among top-tier press and VICs",
+      "deliverables": [
+        "Mailed FSC cotton/linen save-the-date cards",
+        "Pre-wave European brand-lift baseline (n=1,800)",
+        "Artisan & client advisor immersion sessions",
+        "Embargoed press dossier distribution"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Editorial Reveal",
+      "week_start": 5,
+      "week_end": 8,
+      "dates": "29 Mar – 25 Apr 2027",
+      "objective": "Establish Quietly Unmistakable visual and craft codes",
+      "deliverables": [
+        "90s Atelier Film debut & digital concierge launch",
+        "Flagship travertine & linen windows across 18 boutiques",
+        "Milan Design Week architectural reading room",
+        "Tier-1 European print Wave 1 gatefolds"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Salon Tour Peak",
+      "week_start": 9,
+      "week_end": 16,
+      "dates": "26 Apr – 20 Jun 2027",
+      "objective": "Convert invitation-only intimacy into high-margin revenue",
+      "deliverables": [
+        "10-city Private Salon Tour (FR, IT, UK, CH, DE, ES)",
+        "Vert Olive Douce salon-allocated edition previews",
+        "Complimentary interior tonal hot-stamping",
+        "2,400 targeted VIC & HNW appointments"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Summer Light",
+      "week_start": 17,
+      "week_end": 21,
+      "dates": "21 Jun – 25 Jul 2027",
+      "objective": "Capture cultural travelers & Mediterranean summer momentum",
+      "deliverables": [
+        "Palace hotel concierge referral program",
+        "Ivoire Craie daylight editorial vignette series",
+        "Tier-1 European print Wave 2",
+        "Geo-curated quiet invitations in luxury postcodes"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Sustain & Harvest",
+      "week_start": 22,
+      "week_end": 24,
+      "dates": "26 Jul – 15 Aug 2027",
+      "objective": "Close SS27 cleanly & lock long-term clienteling equity",
+      "deliverables": [
+        "Post-appointment Maison Care & Repair letters",
+        "Post-wave European brand-lift panel survey",
+        "90-day CRM attribution & ROMI synthesis",
+        "AW27 collector transition briefing"
+      ]
+    }
+  ]
+}

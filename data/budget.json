@@ -1,0 +1,56 @@
+{
+  "currency": "EUR",
+  "total_budget_eur": 8500000,
+  "pillars": [
+    {
+      "id": "salons",
+      "name": "Private Client Salons & VIC Tour",
+      "amount_eur": 2550000,
+      "share_pct": 30.0,
+      "focus": "10 invitation-only flagship salons, artisan demonstrations, hospitality, linen cards"
+    },
+    {
+      "id": "print",
+      "name": "Curated Print, Editorial & Prestige Media",
+      "amount_eur": 1870000,
+      "share_pct": 22.0,
+      "focus": "FT How To Spend It, M Le Magazine du Monde, Wallpaper*, AD, SZ Magazin, El País Semanal"
+    },
+    {
+      "id": "production",
+      "name": "Film, Photography & Creative Production",
+      "amount_eur": 1530000,
+      "share_pct": 18.0,
+      "focus": "90s hero atelier film, 3 vignettes, Paris/Milan analog shoot, acoustic score"
+    },
+    {
+      "id": "windows",
+      "name": "Boutique Windows & Visual Merchandising",
+      "amount_eur": 1020000,
+      "share_pct": 12.0,
+      "focus": "Modular travertine plinths, raw Belgian linen drapes across 18 EU boutiques"
+    },
+    {
+      "id": "digital",
+      "name": "Targeted Digital, CRM & Concierge",
+      "amount_eur": 850000,
+      "share_pct": 10.0,
+      "focus": "Microsite concierge booking, segmented CRM, prestige Connected TV, quiet search"
+    },
+    {
+      "id": "measurement",
+      "name": "Measurement, PR Seeding & Reserve",
+      "amount_eur": 680000,
+      "share_pct": 8.0,
+      "focus": "Pre/post brand-lift panel, curated press previews, traceability pack, contingency"
+    }
+  ],
+  "market_allocations": [
+    {"code": "FR", "market": "France", "amount_eur": 2295000, "share_pct": 27.0},
+    {"code": "IT", "market": "Italy", "amount_eur": 1785000, "share_pct": 21.0},
+    {"code": "UK", "market": "United Kingdom", "amount_eur": 1615000, "share_pct": 19.0},
+    {"code": "CH", "market": "Switzerland", "amount_eur": 1190000, "share_pct": 14.0},
+    {"code": "DE", "market": "Germany", "amount_eur": 935000, "share_pct": 11.0},
+    {"code": "ES", "market": "Spain", "amount_eur": 680000, "share_pct": 8.0}
+  ]
+}

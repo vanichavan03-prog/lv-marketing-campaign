@@ -1,0 +1,95 @@
+{
+  "campaign": {
+    "title": "Quietly Unmistakable",
+    "maison": "Louis Vuitton",
+    "product": "Capucines Mini",
+    "material": "Full-Grain Taurillon Calfskin Leather",
+    "heritage_origin": "Rue Neuve-des-Capucines, Paris (1854)",
+    "region": "European Markets",
+    "season": "SS27",
+    "start_date": "2027-03-01",
+    "end_date": "2027-08-15",
+    "duration_weeks": 24,
+    "price_benchmark_eur": {
+      "min": 6100,
+      "max": 6600,
+      "average_model": 6300
+    },
+    "disclaimer": "Illustrative marketing strategy and brand management plan created for planning purposes. Figures are modeled benchmarks, not official LVMH disclosures. Visuals are AI-generated concept mockups."
+  },
+  "palette": {
+    "ivory": "#F5F1EA",
+    "espresso": "#1A1614",
+    "champagne": "#B89F72",
+    "taupe": "#C8BFB0",
+    "olive": "#56554C"
+  },
+  "colorways": [
+    {
+      "name": "Ivoire Craie",
+      "description": "Warm sunlit chalk ivory",
+      "hardware": "Brushed pale champagne",
+      "allocation": "Hero campaign shade — all 6 markets",
+      "swatch": "#EFEAE1"
+    },
+    {
+      "name": "Taupe Atelier",
+      "description": "Limestone mineral sand",
+      "hardware": "Brushed antique gold",
+      "allocation": "Core flagship permanent-feel anchor",
+      "swatch": "#B8AD9E"
+    },
+    {
+      "name": "Espresso Noir",
+      "description": "Deep roasted coffee brown",
+      "hardware": "Satin champagne / ruthenium",
+      "allocation": "Elevated evening & collector edition",
+      "swatch": "#382820"
+    },
+    {
+      "name": "Vert Olive Douce",
+      "description": "Soft Mediterranean olive",
+      "hardware": "Brushed pale gold",
+      "allocation": "Salon-allocated edition (by appointment only)",
+      "swatch": "#696A55"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "hero",
+      "file": "assets/images/hero-salon.jpg",
+      "title": "Haussmannian Salon Reveal",
+      "caption": "Sunlit travertine plinth & limestone shadows — Paris hero aesthetic."
+    },
+    {
+      "id": "atelier",
+      "file": "assets/images/atelier-craft.jpg",
+      "title": "Atelier Savoir-Faire",
+      "caption": "Macro saddle-stitching & full-grain calfskin craft narrative."
+    },
+    {
+      "id": "milan",
+      "file": "assets/images/milan-courtyard.jpg",
+      "title": "Milan Courtyard Editorial",
+      "caption": "Daylight European elegance & understated proportion."
+    },
+    {
+      "id": "salon",
+      "file": "assets/images/private-salon.jpg",
+      "title": "Private Client Salon",
+      "caption": "Gallery-like cream plaster, fluted travertine & walnut study table."
+    }
+  ],
+  "documents": [
+    {"id": "01", "title": "Executive Summary", "path": "docs/01-executive-summary.md"},
+    {"id": "02", "title": "Product & Brand Architecture", "path": "docs/02-product-brand-architecture.md"},
+    {"id": "03", "title": "European Market Strategy", "path": "docs/03-european-market-strategy.md"},
+    {"id": "04", "title": "Audience Personas", "path": "docs/04-audience-personas.md"},
+    {"id": "05", "title": "Creative Brief & Art Direction", "path": "docs/05-creative-brief-direction.md"},
+    {"id": "06", "title": "Messaging & Copy Deck", "path": "docs/06-messaging-and-copy-deck.md"},
+    {"id": "07", "title": "Media Plan & Activations", "path": "docs/07-media-plan-and-activations.md"},
+    {"id": "08", "title": "SS27 Launch Calendar", "path": "docs/08-content-calendar-ss27.md"},
+    {"id": "09", "title": "Budget & KPI Framework", "path": "docs/09-budget-and-kpi-framework.md"},
+    {"id": "10", "title": "Risk, ESG & Governance", "path": "docs/10-risk-compliance-governance.md"}
+  ]
+}

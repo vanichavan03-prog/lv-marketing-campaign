@@ -1,0 +1,25 @@
+name: European Market Adaptation
+description: Propose a localized print, salon, or concierge adaptation for a European market
+title: "[Market] "
+labels: ["market-adaptation"]
+body:
+  - type: dropdown
+    id: market
+    attributes:
+      label: European Market
+      options:
+        - France (FR)
+        - Italy (IT)
+        - United Kingdom (UK)
+        - Switzerland (CH)
+        - Germany (DE)
+        - Spain (ES)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Localization & Cultural Rationale
+      description: Detail transcreation updates, local editorial partner, or salon schedule adjustment.
+    validations:
+      required: true

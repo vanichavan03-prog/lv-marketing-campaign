@@ -1,0 +1,24 @@
+name: Campaign Deliverable
+description: Track a new strategic, creative, or experiential deliverable for SS27
+title: "[Deliverable] "
+labels: ["campaign-deliverable"]
+body:
+  - type: dropdown
+    id: workstream
+    attributes:
+      label: Workstream
+      options:
+        - Strategy & Positioning
+        - Creative & Copy
+        - Private Client Salons
+        - Media & Editorial
+        - Budget & KPIs
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Deliverable Scope & Acceptance Criteria
+      description: Outline target market, timeline week, and brand alignment criteria.
+    validations:
+      required: true
