@@ -1,0 +1,38 @@
+name: Validate & Build Campaign
+
+on:
+  push:
+    branches: [main, "campaign/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate campaign data, sums, calendar & assets
+        run: python scripts/validate_campaign.py
+
+      - name: Build static microsite & executive dossier
+        run: python scripts/build_site.py
+
+      - name: Verify build outputs
+        run: |
+          test -f dist/index.html
+          test -f dist/full-campaign-dossier.md
+          test -d dist/assets/images
+
+      - name: Upload built microsite artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: campaign-microsite
+          path: dist/
+          retention-days: 30

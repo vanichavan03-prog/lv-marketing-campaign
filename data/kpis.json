@@ -1,0 +1,23 @@
+{
+  "revenue_target_eur": 29750000,
+  "return_ratio_target": 3.5,
+  "avg_unit_price_eur": 6300,
+  "salon_appointments_target": 2400,
+  "salon_conversion_rate_pct": 34.0,
+  "salon_direct_units_target": 816,
+  "revenue_bridge": [
+    {"stream": "Direct Private Salon Purchases (816 units × €6,300)", "amount_eur": 5140800},
+    {"stream": "Flagship & Boutique Assisted Lift (Non-Salon)", "amount_eur": 14809200},
+    {"stream": "CRM Follow-Up & Halo Capucines Line Upgrades", "amount_eur": 9800000}
+  ],
+  "scorecard": [
+    {"category": "Commercial", "metric": "Campaign-Attributed Revenue", "target": "€29.75M", "note": "3.50× total campaign budget"},
+    {"category": "Commercial", "metric": "Capucines Mini Unit Sell-Through", "target": "+18% YoY", "note": "Full-price integrity across 6 EU markets"},
+    {"category": "Experiential", "metric": "Private Salon Appointments Completed", "target": "2,400", "note": "Across 10 European flagship houses"},
+    {"category": "Experiential", "metric": "Salon-to-Purchase Conversion Rate", "target": "34%", "note": "816 direct salon unit sales"},
+    {"category": "Acquisition", "metric": "New-to-High-Leather Client Share", "target": "22%", "note": "Upgrading canvas/fragrance or new HNW"},
+    {"category": "Digital / CRM", "metric": "Qualified Concierge Inquiries", "target": "6,500", "note": "Personal advisor response within 24h"},
+    {"category": "Brand Equity", "metric": "Craftsmanship & Timelessness Lift", "target": "+9 pts", "note": "Matched EU panel (n=1,800)"},
+    {"category": "Earned Media", "metric": "Tier-1 Editorial Placements", "target": "45+", "note": "Print & accredited luxury digital titles"}
+  ]
+}

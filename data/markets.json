@@ -1,0 +1,102 @@
+{
+  "total_salons": 10,
+  "total_target_slots": 2400,
+  "local_vic_target_share_pct": 65,
+  "cultural_traveler_target_share_pct": 35,
+  "markets": [
+    {
+      "code": "FR",
+      "name": "France",
+      "tier": 1,
+      "language": "FR",
+      "budget_eur": 2295000,
+      "share_pct": 27.0,
+      "hero_headline": "Discrètement inimitable.",
+      "invitation_line": "Nous serions honorés de vous recevoir en salon privé.",
+      "cultural_hook": "Direct lineage to Rue Neuve-des-Capucines (1854) and Paris gallery week.",
+      "print_partners": ["M Le Magazine du Monde", "AD France", "Numéro Art"],
+      "salons": [
+        {"city": "Paris", "house": "Place Vendôme / Rue Saint-Honoré", "weeks": "W8–W10", "dates": "2–22 Apr 2027", "slots": 360}
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "tier": 1,
+      "language": "IT",
+      "budget_eur": 1785000,
+      "share_pct": 21.0,
+      "hero_headline": "Silenziosamente inconfondibile.",
+      "invitation_line": "Un invito riservato per scoprire il savoir-faire Capucines.",
+      "cultural_hook": "Architectural stone reading room timed with Milan Design Week.",
+      "print_partners": ["AD Italia", "Corriere della Sera – Living", "Wallpaper*"],
+      "salons": [
+        {"city": "Milan", "house": "Via Montenapoleone", "weeks": "W9–W11", "dates": "12–30 Apr 2027", "slots": 280},
+        {"city": "Rome", "house": "Via Condotti", "weeks": "W12–W13", "dates": "3–16 May 2027", "slots": 180}
+      ]
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "tier": 1,
+      "language": "EN",
+      "budget_eur": 1615000,
+      "share_pct": 19.0,
+      "hero_headline": "Quietly unmistakable.",
+      "invitation_line": "A private viewing of the SS27 Capucines Mini collection.",
+      "cultural_hook": "Summer contemporary arts patronage and private New Bond Street suites.",
+      "print_partners": ["FT How To Spend It", "Wallpaper*", "Harper's Bazaar Art UK"],
+      "salons": [
+        {"city": "London", "house": "New Bond Street", "weeks": "W11–W14", "dates": "26 Apr – 23 May 2027", "slots": 500}
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "tier": 2,
+      "language": "FR / DE",
+      "budget_eur": 1190000,
+      "share_pct": 14.0,
+      "hero_headline": "Discrètement inimitable. / Still unverwechselbar.",
+      "invitation_line": "Sur rendez-vous uniquement. / Ausschließlich nach Vereinbarung.",
+      "cultural_hook": "Ultra-discreet appointment suites with bilingual senior client advisors.",
+      "print_partners": ["NZZ Bellevue", "Bilan Luxe", "FT HTSI Europe"],
+      "salons": [
+        {"city": "Zurich", "house": "Bahnhofstrasse", "weeks": "W12–W14", "dates": "3–23 May 2027", "slots": 220},
+        {"city": "Geneva", "house": "Rue du Rhône", "weeks": "W15–W16", "dates": "24 May – 6 Jun 2027", "slots": 200}
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "tier": 2,
+      "language": "DE",
+      "budget_eur": 935000,
+      "share_pct": 11.0,
+      "hero_headline": "Still unverwechselbar.",
+      "invitation_line": "Eine persönliche Präsentation der Handwerkskunst in kleinem Rahmen.",
+      "cultural_hook": "Precision engineering, structural longevity, and quiet understated styling.",
+      "print_partners": ["Süddeutsche Zeitung Magazin", "AD Germany", "ZEIT Magazin"],
+      "salons": [
+        {"city": "Munich", "house": "Maximilianstrasse", "weeks": "W13–W14", "dates": "10–23 May 2027", "slots": 200},
+        {"city": "Berlin", "house": "Kurfürstendamm", "weeks": "W15–W16", "dates": "24 May – 6 Jun 2027", "slots": 160}
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "tier": 3,
+      "language": "ES",
+      "budget_eur": 680000,
+      "share_pct": 8.0,
+      "hero_headline": "Serenamente inconfundible.",
+      "invitation_line": "Una cita privada para contemplar la piel Taurillon en su estado más puro.",
+      "cultural_hook": "Golden-hour terrace salons celebrating Ivoire Craie & Vert Olive Douce.",
+      "print_partners": ["El País Semanal", "AD Spain", "Harper's Bazaar Spain"],
+      "salons": [
+        {"city": "Madrid", "house": "Calle de Serrano", "weeks": "W14–W15", "dates": "17–30 May 2027", "slots": 160},
+        {"city": "Barcelona", "house": "Passeig de Gràcia", "weeks": "W15–W16", "dates": "24 May – 6 Jun 2027", "slots": 140}
+      ]
+    }
+  ]
+}

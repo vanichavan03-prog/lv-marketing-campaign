@@ -1,0 +1,47 @@
+name: Package & Publish Campaign Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to package"
+        required: true
+        default: "v1.0.0-ss27"
+
+permissions:
+  contents: write
+
+jobs:
+  package-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate & build campaign bundle
+        run: |
+          python scripts/validate_campaign.py
+          python scripts/build_site.py
+
+      - name: Create ZIP submission bundle
+        run: |
+          zip -r lv-capucines-quietly-unmistakable-ss27.zip \
+            README.md docs/ data/ assets/ dist/
+
+      - name: Upload assets to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.event.inputs.tag || github.ref_name }}
+        run: |
+          gh release upload "$TAG_NAME" \
+            lv-capucines-quietly-unmistakable-ss27.zip \
+            dist/full-campaign-dossier.md \
+            --clobber
